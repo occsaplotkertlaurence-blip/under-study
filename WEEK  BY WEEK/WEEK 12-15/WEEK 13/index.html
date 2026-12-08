@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratory 13 - Record List Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="label">Laboratory Activity</p>
+    <h1>Laboratory 13 - Record List Manager</h1>
+  </header>
+
+  <main class="container">
+    <!-- Add form -->
+    <section class="card">
+      <h2>Add Student</h2>
+      <div class="form">
+        <input type="text" id="idInput" placeholder="Student ID">
+        <input type="text" id="nameInput" placeholder="Name">
+        <input type="text" id="courseInput" placeholder="Course">
+        <input type="number" id="yearInput" placeholder="Year">
+        <button id="addBtn" class="btn">Add</button>
+      </div>
+    </section>
+
+    <!-- Edit form -->
+    <section class="card">
+      <h2>Edit Student</h2>
+      <div class="form">
+        <select id="editRecord"></select>
+        <select id="editProperty">
+          <option value="id">Student ID</option>
+          <option value="name">Name</option>
+          <option value="course">Course</option>
+          <option value="year">Year</option>
+        </select>
+        <input type="text" id="editValue" placeholder="New value">
+        <button id="editBtn" class="btn">Save Edit</button>
+      </div>
+    </section>
+
+    <!-- Table -->
+    <section class="card wide">
+      <h2>Student Records</h2>
+      <table class="record-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Year</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="page-footer">Week 13 · IT103 - Programming 1</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

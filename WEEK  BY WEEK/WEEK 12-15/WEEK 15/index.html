@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratory 15 - Repeated Browser Output</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="label">Laboratory Activity</p>
+    <h1>Laboratory 15 - Repeated Browser Output</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- Step 1: Loop-tracing worksheet -->
+    <section class="card wide">
+      <h2>1. Loop-Tracing Worksheet</h2>
+
+      <h3>Snippet A</h3>
+      <pre class="code">let total = 0;
+for (let i = 1; i <= 4; i++) {
+    total = total + i;
+}
+console.log(total);</pre>
+      <table class="record-table">
+        <thead>
+          <tr><th>Iteration</th><th>i</th><th>i &lt;= 4?</th><th>total</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>1</td><td>true</td><td>1</td></tr>
+          <tr><td>2</td><td>2</td><td>true</td><td>3</td></tr>
+          <tr><td>3</td><td>3</td><td>true</td><td>6</td></tr>
+          <tr><td>4</td><td>4</td><td>true</td><td>10</td></tr>
+          <tr><td>-</td><td>5</td><td>false (stop)</td><td>10</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Output: <strong>10</strong></p>
+
+      <h3>Snippet B</h3>
+      <pre class="code">let n = 20;
+while (n > 2) {
+    n = n / 2;
+}
+console.log(n);</pre>
+      <table class="record-table">
+        <thead>
+          <tr><th>Iteration</th><th>n before</th><th>n &gt; 2?</th><th>n after</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>20</td><td>true</td><td>10</td></tr>
+          <tr><td>2</td><td>10</td><td>true</td><td>5</td></tr>
+          <tr><td>3</td><td>5</td><td>true</td><td>2.5</td></tr>
+          <tr><td>4</td><td>2.5</td><td>true</td><td>1.25</td></tr>
+          <tr><td>-</td><td>1.25</td><td>false (stop)</td><td>1.25</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Output: <strong>1.25</strong></p>
+
+      <h3>Snippet C</h3>
+      <pre class="code">let x = 10;
+do {
+    console.log(x);
+    x = x + 5;
+} while (x < 10);</pre>
+      <table class="record-table">
+        <thead>
+          <tr><th>Iteration</th><th>x printed</th><th>x after</th><th>x &lt; 10?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>10</td><td>15</td><td>false (stop)</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Output: <strong>10</strong>. The condition is false from the start, but do...while still runs once.</p>
+    </section>
+
+    <!-- Step 2: for, while, do...while exercises -->
+    <section class="card">
+      <h2>2. Loop Exercises</h2>
+      <h3>for loop</h3>
+      <div id="forOutput" class="output"></div>
+      <h3>while loop</h3>
+      <div id="whileOutput" class="output"></div>
+      <h3>do...while loop</h3>
+      <div id="doWhileOutput" class="output"></div>
+    </section>
+
+    <!-- Step 3 & 4: Multiplication table -->
+    <section class="card">
+      <h2>3. Multiplication Table</h2>
+      <div class="form">
+        <input type="number" id="numberInput" placeholder="Enter a number (1-12)">
+        <button id="generateBtn" class="btn">Generate Table</button>
+      </div>
+      <p id="tableMessage" class="message"></p>
+      <div id="multiTable"></div>
+    </section>
+
+    <!-- Step 5: Records list -->
+    <section class="card">
+      <h2>4. Student Records</h2>
+      <ol id="recordList" class="record-list"></ol>
+    </section>
+
+    <!-- Step 6: Debugging exercise -->
+    <section class="card">
+      <h2>5. Debugging Exercise</h2>
+
+      <h3>Bug 1: Infinite loop</h3>
+      <pre class="code bad">let i = 1;
+while (i <= 5) {
+    console.log(i);
+    // forgot i++ - loop never ends
+}</pre>
+      <pre class="code good">let i = 1;
+while (i <= 5) {
+    console.log(i);
+    i++; // fix: change the condition
+}</pre>
+      <div id="fixOneOutput" class="output"></div>
+
+      <h3>Bug 2: Off-by-one</h3>
+      <pre class="code bad">const fruits = ["Apple", "Mango", "Banana"];
+for (let i = 0; i <= fruits.length; i++) {
+    console.log(fruits[i]); // last one is undefined
+}</pre>
+      <pre class="code good">const fruits = ["Apple", "Mango", "Banana"];
+for (let i = 0; i < fruits.length; i++) {
+    console.log(fruits[i]); // fix: use &lt; not &lt;=
+}</pre>
+      <div id="fixTwoOutput" class="output"></div>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">Week 15 · IT103 - Programming 1</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+.page-header {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  padding: 24px 32px;
+}
+
+.label {
+  color: #f5d90a;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 32px;
+}
+
+.card {
+  flex: 1 1 340px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card.wide {
+  flex: 1 1 100%;
+}
+
+.card h2 {
+  margin-top: 0;
+  border-bottom: 3px solid #f5d90a;
+  padding-bottom: 8px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 18px 0 8px;
+}
+
+/* Code blocks */
+.code {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+  padding: 12px;
+  border-radius: 6px;
+  font-family: Consolas, monospace;
+  font-size: 13px;
+  overflow-x: auto;
+}
+
+.code.bad {
+  border-left: 5px solid #c0392b;
+}
+
+.code.good {
+  border-left: 5px solid #27ae60;
+}
+
+/* Output boxes */
+.output {
+  background-color: #fafafa;
+  border-left: 5px solid #f5d90a;
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.note,
+.message {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Forms */
+.form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn {
+  background-color: #f5d90a;
+  color: #1e1e1e;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e0c400;
+}
+
+/* Tables */
+.record-table,
+.multi-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 8px;
+}
+
+.record-table th {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  text-align: left;
+  padding: 8px;
+}
+
+.record-table td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.multi-table th,
+.multi-table td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 6px;
+}
+
+.multi-table th {
+  background-color: #1e1e1e;
+  color: #f5d90a;
+}
+
+.multi-table td.diagonal {
+  background-color: #fff6b3;
+  font-weight: bold;
+}
+
+/* Records list */
+.record-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.record-course {
+  color: #777;
+  font-size: 13px;
+}
+
+.page-footer {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  padding: 16px;
+}
