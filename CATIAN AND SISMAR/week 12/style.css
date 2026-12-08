@@ -1,0 +1,76 @@
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    background-color: #eef2f7;
+    color: #1d2a3a;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #1f4e79;
+}
+
+.header {
+    color: #66251D;
+    font-size: 10px;
+    padding-left: 100px;
+    border: 1px solid black;
+    margin-left: 10px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.box {
+    width: 380px;
+    background-color: #ffffff;
+    border-top: 6px solid #1f4e79;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* object block */
+.student-card {
+    background-color: #f4f8fc;
+    border: 1px dashed #1f4e79;
+    border-radius: 6px;
+    padding: 6px 14px;
+}
+
+.line {
+    margin: 8px 0;
+}
+
+/* array list */
+.subjects {
+    padding-left: 22px;
+}
+
+.subject {
+    padding: 6px 0;
+}
+
+.subject:nth-child(odd) {
+    color: #1f4e79;
+}
+
+.btn {
+    width: 100%;
+    margin-top: 14px;
+    background-color: #1f4e79;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #163a5c;
+}

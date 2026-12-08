@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratory 10 - Interactive Webpage</title>
+  <!-- external style: the link tag sits inside head -->
+  <link href="style.css" rel="stylesheet">
+  <!-- defer: the script runs only after the page elements exist -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1 class="header">Laboratory 10 - Interactive Webpage</h1>
+  <p class="header">Programming 1: JavaScript</p>
+
+  <div class="card">
+    <h2>Grade Checker</h2>
+
+    <label for="name">Student Name</label>
+    <input id="name" type="text" placeholder="Enter your name" />
+
+    <label for="score">Score (0 - 100)</label>
+    <input id="score" type="number" placeholder="Enter your score" />
+
+    <button id="checkBtn">Check Grade</button>
+
+    <!-- output area -->
+    <p id="output"></p>
+  </div>
+</body>
+</html>

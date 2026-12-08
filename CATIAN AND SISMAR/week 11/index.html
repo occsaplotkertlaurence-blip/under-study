@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory 11 - Validated Form</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="validation.js" defer></script>
+</head>
+
+<body>
+    <h1 class="header">Laboratory 11 - Validated Form</h1>
+    <p class="header">Programming 1: Javascript</p>
+
+    <form id="registrationForm" class="card">
+        <h2>Student Registration</h2>
+
+        <!-- TextField -->
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" />
+
+        <!-- NumberField -->
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" placeholder="Enter your age" />
+
+        <!-- Select -->
+        <label for="course">Course</label>
+        <select id="course" name="course">
+            <option value="">-- Select a course --</option>
+            <option value="BSIT">BSIT</option>
+            <option value="BSCS">BSCS</option>
+            <option value="BSIS">BSIS</option>
+        </select>
+
+        <!-- Radio Button: every button in the group shares the same name -->
+        <p class="group-label">Gender</p>
+        <input type="radio" id="male" name="gender" value="Male" />
+        <label for="male" class="inline">Male</label>
+        <input type="radio" id="female" name="gender" value="Female" />
+        <label for="female" class="inline">Female</label>
+
+        <!-- Checkbox -->
+        <p class="group-label">Agreement</p>
+        <input type="checkbox" id="agree" name="agree" />
+        <label for="agree" class="inline">I accept the terms and conditions</label>
+
+        <button type="submit" id="submitBtn">Register</button>
+
+        <!-- output area -->
+        <ul id="errors"></ul>
+        <p id="result"></p>
+    </form>
+
+    <!-- Test result table -->
+    <div class="card wide">
+        <h2>Test Results</h2>
+        <table>
+            <tr>
+                <th>#</th>
+                <th>Input</th>
+                <th>Expected</th>
+                <th>Actual</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Edrian Cruz, 19, BSIT, Male, agreed</td>
+                <td>Valid - success message</td>
+                <td>Passed</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Bea Fernandez, 21, BSCS, Female, agreed</td>
+                <td>Valid - success message</td>
+                <td>Passed</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Mark Ramirez, 60, BSIS, Male, agreed</td>
+                <td>Valid - success message (60 is the top of the range)</td>
+                <td>Passed</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Everything empty</td>
+                <td>Invalid - shows all 5 errors together</td>
+                <td>Passed</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Jo, 19, BSIT, Male, agreed</td>
+                <td>Invalid - name must be more than 3 characters</td>
+                <td>Passed</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Carlo Mendoza, 12, no course, Male, agreed</td>
+                <td>Invalid - age must be 16 to 60, please select a course</td>
+                <td>Passed</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

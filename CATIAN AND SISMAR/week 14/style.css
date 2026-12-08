@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, sans-serif;
+  color: #1c1e22;
+  background: #f1f2f4;
+}
+
+.page-header,
+.container,
+.page-footer {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.label {
+  margin: 0;
+  color: #8a7400;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 4px 0 20px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  min-width: 0;
+  padding: 20px;
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input,
+.btn {
+  padding: 9px 10px;
+  font: inherit;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+.btn {
+  color: #fff;
+  background: #1c1e22;
+  cursor: pointer;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.message {
+  min-height: 1.4em;
+  font-weight: 600;
+}
+
+.record-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.record-table th,
+.record-table td {
+  padding: 9px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.record-table th {
+  background: #f7df1e;
+}
+
+.page-footer {
+  padding-top: 16px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+@media (max-width: 700px) {
+  .container,
+  .button-row {
+    grid-template-columns: 1fr;
+  }
+}

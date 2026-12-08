@@ -1,0 +1,14 @@
+.header {
+    color: #66251D;
+    font-size: 10px;
+    padding-left: 100px;
+    border: 1px solid black;
+    margin-left: 10px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    padding: 20px;
+}
