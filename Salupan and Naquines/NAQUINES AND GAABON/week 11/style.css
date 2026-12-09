@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 24px;
+}
+
+main {
+  max-width: 460px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.field {
+  margin-bottom: 16px;
+  border: 0;
+  padding: 0;
+}
+
+.field > label,
+legend {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+fieldset label,
+#terms + label {
+  display: inline;
+  font-weight: normal;
+  margin-right: 12px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  background: #f5d90a;
+  border: 0;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#message {
+  margin-top: 16px;
+  color: #1a7f37;
+  font-weight: bold;
+}
+
+#errors {
+  color: #b42318;
+  background: #fdecea;
+  padding: 0;
+  margin: 16px 0 0;
+  list-style-position: inside;
+}
+
+#errors:not(:empty) {
+  padding: 12px;
+}
+
+#result {
+  font-weight: bold;
+}

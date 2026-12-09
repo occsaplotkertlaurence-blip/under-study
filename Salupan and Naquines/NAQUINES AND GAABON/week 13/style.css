@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 24px;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.record-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.record-table th {
+  background: #1b1b1b;
+  color: #f5d90a;
+  text-align: left;
+  padding: 10px;
+}
+
+.record-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.empty-row td {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  padding: 20px;
+}
+
+.status {
+  min-height: 1.2em;
+  margin: 12px 0 0;
+  font-weight: bold;
+  color: #1a7f37;
+}
+
+.status.error {
+  color: #b42318;
+}
+
+.row-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 140px;
+}
+
+.field label {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input,
+select {
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  background: #f5d90a;
+  border: 0;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.remove-btn {
+  background: #fdecea;
+  color: #b42318;
+  padding: 6px 12px;
+}

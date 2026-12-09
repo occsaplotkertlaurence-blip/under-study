@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratory 11 - Course Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Course Registration</h1>
+
+    <!-- novalidate so our own JavaScript validation (and error list) runs -->
+    <form id="registrationForm" novalidate>
+
+      <!-- 1. Text -->
+      <div class="field">
+        <label for="username">Username (4-10 characters)</label>
+        <input type="text" id="username" name="username" maxlength="10" placeholder="Enter your username">
+      </div>
+
+      <!-- 2. Password -->
+      <div class="field">
+        <label for="password">Password (at least 8 characters)</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+      </div>
+
+      <!-- 3. Number -->
+      <div class="field">
+        <label for="units">Units enrolled (1-24)</label>
+        <input type="number" id="units" name="units" placeholder="e.g. 18">
+      </div>
+
+      <!-- 4. Select -->
+      <div class="field">
+        <label for="program">Program</label>
+        <select id="program" name="program">
+          <option value="" selected disabled>Select a program</option>
+          <option value="BSIT">BS Information Technology</option>
+          <option value="BSCS">BS Computer Science</option>
+          <option value="BSIS">BS Information Systems</option>
+        </select>
+      </div>
+
+      <!-- 5. Radio (shared name, each with its own id + label) -->
+      <fieldset class="field">
+        <legend>Enrollment status</legend>
+        <input type="radio" id="statusRegular" name="status" value="Regular">
+        <label for="statusRegular">Regular</label>
+        <input type="radio" id="statusIrregular" name="status" value="Irregular">
+        <label for="statusIrregular">Irregular</label>
+      </fieldset>
+
+      <!-- 6. Checkbox -->
+      <div class="field">
+        <input type="checkbox" id="terms" name="terms">
+        <label for="terms">I accept the terms and conditions</label>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <div id="message" role="status"></div>
+    <ul id="errors" role="alert"></ul>
+    <p id="result"></p>
+  </main>
+
+  <script src="validation.js"></script>
+</body>
+</html>
